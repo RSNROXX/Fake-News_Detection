@@ -44,7 +44,7 @@ boxplot(que ~ type,news,ylim=c(0,20),col=c("red","orange"))
 #we can observe that fake news have more question marks than real
 
 #function for finding words in each text
-terms<- function(fake, text_column, group_column){
+terms <- function(fake, text_column, group_column){
   
   group_column <- enquo(group_column)  
   text_column <- enquo(text_column)
